@@ -5,15 +5,9 @@ Self page
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dushyant Chauhan | Cybersecurity Portfolio</title>
-  <style>
-    body { font-family: Arial; margin: 40px; background: #f5f7fa; color: #222; }
-    h1 { color: #007bff; }
-    .card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-bottom: 20px; }
-    a { color: #007bff; text-decoration: none; }
-  </style>
-</head>
-<body>
+  Dushyant Chauhan | Cybersecurity 
+  
+    
   <h1>👋 Hi, I'm Dushyant Chauhan</h1>
   <p>💻 Aspiring Cybersecurity Analyst | CEH Certified | Passionate about Threat Detection, SIEM, and Penetration Testing</p>
 
