@@ -1,16 +1,12 @@
-# dushyantchauhan.github.io
-Self page 
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  Dushyant Chauhan | Cybersecurity 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
   
-    
   <h1>👋 Hi, I'm Dushyant Chauhan</h1>
   <p>💻 Aspiring Cybersecurity Analyst | CEH Certified | Passionate about Threat Detection, SIEM, and Penetration Testing</p>
-
+Dushyant Chauhan | Cybersecurity 
   <div class="card">
     <h2>🔹 Projects</h2>
     <ul>
